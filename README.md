@@ -1,34 +1,124 @@
-![logo](https://github.com/abdulghaffarmari730/Abdul-Ghaffar/blob/main/ghaffar%20picture.jpg)
 
-<h1 align="center">Hi 👋, I'm Abdul Ghaffar</h1>
-<h3 align="center">AI Engineer in Progress | Python Programmer | Passionate about Machine Learning</h3>\
-<img align="right" alt="coding" width="40" src="https://camo.githubusercontent.com/9598e31248e0d0f2f0067ae8cf24c68d2226621cdc3ee5303f930e4a3ea66ab4/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abdulghaffarmari730&label=Profile%20views&color=0e75b6&style=flat" alt="abdulghaffarmari730" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B5D,100:00A6C7&height=220&section=header&text=ABDUL%20GHAFFAR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20Student%20%7C%20Python%20Developer&descSize=16&descAlignY=60" width="100%" />
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+<img src="https://raw.githubusercontent.com/abdulghaffarmari730/abdulghaffarmari730/main/profile.jpg" width="170" alt="Abdul Ghaffar"/>
 
-- 🌱 I’m currently learning **Python and its libraries**
+# Hi 👋, I'm Abdul Ghaffar
 
-- 👨‍💻 All of my projects are available at [https://github.com/abdulghaffarmari730/AI-project](https://github.com/abdulghaffarmari730/AI-project)
+### 🎓 AI Student | 🐍 Python Programmer | 🤖 AI & ML Enthusiast
 
-- 📫 How to reach me **abdulghaffarmari730@gmail.com**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=00C7FF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Learning+Python+and+Machine+Learning;Building+Projects+and+Learning+Every+Day" />
 
-- ⚡ Fun fact **I am funny😅**
+<img src="https://komarev.com/ghpvc/?username=abdulghaffarmari730&label=PROFILE%20VIEWS&color=0891b2&style=for-the-badge" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abdul ghaffar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdul ghaffar" height="30" width="40" /></a>
-<a href="https://fb.com/abdul ghaffar mari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="abdul ghaffar mari" height="30" width="40" /></a>
-<a href="https://instagram.com/ghaffar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ghaffar" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/https://www.youtube.com/@abdulghaffarmari-d7v" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="https://www.youtube.com/@abdulghaffarmari-d7v" height="30" width="40" /></a>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a second-year **BS Artificial Intelligence student** at **Mehran University of Engineering & Technology (MUET), Jamshoro, Pakistan**.
+
+- 🎓 Studying Artificial Intelligence.
+- 🐍 Working with Python programming.
+- 📊 Exploring Data Analysis and Visualization.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💡 Practicing problem-solving and programming.
+- 🚀 Learning new technologies and building practical projects.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,java" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+### Python Libraries & Data Science
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abdulghaffarmari730&show_icons=true&locale=en&layout=compact" alt="abdulghaffarmari730" /></p>
+<p>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abdulghaffarmari730&show_icons=true&locale=en" alt="abdulghaffarmari730" /></p>
+### Database & Development Tools
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abdulghaffarmari730&" alt="abdulghaffarmari730" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
+</p>
+
+### Currently Exploring
+
+<p>
+<img src="https://img.shields.io/badge/Machine%20Learning-102A43?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+</p>
+
+---
+
+## 📂 Projects & Practice
+
+<div align="center">
+
+<a href="https://github.com/abdulghaffarmari730/AI-project">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=abdulghaffarmari730&repo=AI-project&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+### Areas I'm Exploring
+
+- Python Programming
+- Data Analysis
+- Machine Learning
+- Artificial Intelligence
+- Data Structures & Algorithms
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=abdulghaffarmari730&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulghaffarmari730&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=abdulghaffarmari730&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/abdulghaffarmari730">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:abdulghaffarmari730@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💻 LEARN • BUILD • EXPLORE • IMPROVE
+
+*Building my knowledge, one project at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B5D,100:00A6C7&height=110&section=footer" width="100%" />
+
+</div>
