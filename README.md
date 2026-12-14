@@ -101,24 +101,16 @@ I'm a second-year **BS Artificial Intelligence student** at **Mehran University 
 
 <div align="center">
 
-<a href="https://github.com/abdulghaffarmari730">
+<a href="https://github.com/abdulghaffarmari730" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/abdul-ghaffar-20723a?/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="mailto:abdulghaffarmari730@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💻 LEARN • BUILD • EXPLORE • IMPROVE
-
-*Building my knowledge, one project at a time.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:123B5D,100:00A6C7&height=110&section=footer" width="100%" />
 
 </div>
